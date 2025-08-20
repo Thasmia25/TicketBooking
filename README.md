@@ -1,1 +1,1 @@
-# TicketBooking
+# ticket-booking
